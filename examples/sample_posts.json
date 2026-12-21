@@ -1,0 +1,233 @@
+[
+  {
+    "id": "1",
+    "platform": "twitter",
+    "author": "acme",
+    "text": "We love launching our new analytics dashboard today! #analytics #launch",
+    "created_at": "2026-01-05T09:00:00Z",
+    "likes": 420,
+    "shares": 90,
+    "comments": 35,
+    "views": 20000,
+    "followers": 50000,
+    "hashtags": [
+      "analytics",
+      "launch"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 545,
+    "engagement_rate": 0.02725
+  },
+  {
+    "id": "2",
+    "platform": "instagram",
+    "author": "acme",
+    "text": "Beautiful behind the scenes from the team. Great energy! #team #analytics",
+    "created_at": "2026-01-05T13:00:00Z",
+    "likes": 900,
+    "shares": 40,
+    "comments": 80,
+    "views": 30000,
+    "followers": 80000,
+    "hashtags": [
+      "analytics",
+      "team"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 1020,
+    "engagement_rate": 0.034
+  },
+  {
+    "id": "3",
+    "platform": "linkedin",
+    "author": "acme",
+    "text": "Excellent results: customers report amazing growth with better reporting. #analytics #growth",
+    "created_at": "2026-01-06T10:00:00Z",
+    "likes": 300,
+    "shares": 120,
+    "comments": 45,
+    "views": 15000,
+    "followers": 40000,
+    "hashtags": [
+      "analytics",
+      "growth"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 465,
+    "engagement_rate": 0.031
+  },
+  {
+    "id": "4",
+    "platform": "twitter",
+    "author": "rivalco",
+    "text": "Our reporting is great too. Check the new charts #analytics",
+    "created_at": "2026-01-06T11:00:00Z",
+    "likes": 150,
+    "shares": 20,
+    "comments": 10,
+    "views": 9000,
+    "followers": 30000,
+    "hashtags": [
+      "analytics"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 180,
+    "engagement_rate": 0.02
+  },
+  {
+    "id": "5",
+    "platform": "twitter",
+    "author": "fan_one",
+    "text": "@acme this dashboard is awesome, best tool I have used, thank you!",
+    "created_at": "2026-01-07T09:30:00Z",
+    "likes": 60,
+    "shares": 5,
+    "comments": 4,
+    "views": 2000,
+    "followers": 1200,
+    "hashtags": [],
+    "mentions": [
+      "acme"
+    ],
+    "url": "",
+    "engagement": 69,
+    "engagement_rate": 0.0345
+  },
+  {
+    "id": "6",
+    "platform": "facebook",
+    "author": "acme",
+    "text": "Happy to share customer stories and success tips. #growth #community",
+    "created_at": "2026-01-07T18:00:00Z",
+    "likes": 500,
+    "shares": 70,
+    "comments": 60,
+    "views": 25000,
+    "followers": 60000,
+    "hashtags": [
+      "community",
+      "growth"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 630,
+    "engagement_rate": 0.0252
+  },
+  {
+    "id": "7",
+    "platform": "twitter",
+    "author": "critic",
+    "text": "The export is broken and frustrating, a poor experience",
+    "created_at": "2026-01-08T08:00:00Z",
+    "likes": 20,
+    "shares": 2,
+    "comments": 15,
+    "views": 5000,
+    "followers": 800,
+    "hashtags": [],
+    "mentions": [],
+    "url": "",
+    "engagement": 37,
+    "engagement_rate": 0.0074
+  },
+  {
+    "id": "8",
+    "platform": "tiktok",
+    "author": "acme",
+    "text": "Watch the fantastic 30 second tour #launch #analytics",
+    "created_at": "2026-01-08T20:00:00Z",
+    "likes": 5000,
+    "shares": 800,
+    "comments": 300,
+    "views": 200000,
+    "followers": 150000,
+    "hashtags": [
+      "analytics",
+      "launch"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 6100,
+    "engagement_rate": 0.0305
+  },
+  {
+    "id": "9",
+    "platform": "youtube",
+    "author": "acme",
+    "text": "Full walkthrough: excellent reporting for every team #analytics",
+    "created_at": "2026-01-09T16:00:00Z",
+    "likes": 1200,
+    "shares": 150,
+    "comments": 90,
+    "views": 60000,
+    "followers": 90000,
+    "hashtags": [
+      "analytics"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 1440,
+    "engagement_rate": 0.024
+  },
+  {
+    "id": "10",
+    "platform": "twitter",
+    "author": "acme",
+    "text": "Thanks to our wonderful community for the feedback #community",
+    "created_at": "2026-01-10T09:00:00Z",
+    "likes": 350,
+    "shares": 45,
+    "comments": 30,
+    "views": 18000,
+    "followers": 50000,
+    "hashtags": [
+      "community"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 425,
+    "engagement_rate": 0.023611
+  },
+  {
+    "id": "11",
+    "platform": "instagram",
+    "author": "creator_lee",
+    "text": "I recommend this, impressive charts and a perfect workflow #analytics",
+    "created_at": "2026-01-11T12:00:00Z",
+    "likes": 2000,
+    "shares": 100,
+    "comments": 120,
+    "views": 80000,
+    "followers": 250000,
+    "hashtags": [
+      "analytics"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 2220,
+    "engagement_rate": 0.02775
+  },
+  {
+    "id": "12",
+    "platform": "linkedin",
+    "author": "rivalco",
+    "text": "Announcing updates to our platform #growth",
+    "created_at": "2026-01-12T10:00:00Z",
+    "likes": 100,
+    "shares": 15,
+    "comments": 8,
+    "views": 7000,
+    "followers": 30000,
+    "hashtags": [
+      "growth"
+    ],
+    "mentions": [],
+    "url": "",
+    "engagement": 123,
+    "engagement_rate": 0.017571
+  }
+]

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "social-media-analytics"
+version = "1.0.0"
+description = "Dependency-free social media analytics toolkit: engagement, sentiment, campaigns, competitors, reporting"
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+social-analytics = "social_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["social_analytics"]
